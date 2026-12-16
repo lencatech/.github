@@ -1,7 +1,7 @@
 <h1 align="center">LencaTech</h1>
 
 <p align="center">
-  <b>Software, redes y tecnología industrial hecho en Honduras</b><br>
+  <b>Software, ciberseguridad, telecomunicaciones, soporte y tecnología industrial hecho en Honduras</b><br>
   San Pedro Sula, Honduras · <a href="https://lencatech.com">lencatech.com</a>
 </p>
 
